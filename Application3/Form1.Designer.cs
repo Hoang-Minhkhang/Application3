@@ -381,6 +381,7 @@
 			this.button66 = new System.Windows.Forms.Button();
 			this.checkedListBox5 = new System.Windows.Forms.CheckedListBox();
 			this.groupBox23 = new System.Windows.Forms.GroupBox();
+			this.label139 = new System.Windows.Forms.Label();
 			this.linkLabel7 = new System.Windows.Forms.LinkLabel();
 			this.button16 = new System.Windows.Forms.Button();
 			this.label41 = new System.Windows.Forms.Label();
@@ -662,7 +663,7 @@
 			this.button26.Name = "button26";
 			this.button26.Size = new System.Drawing.Size(98, 26);
 			this.button26.TabIndex = 1;
-			this.button26.Text = "I GOT it ";
+			this.button26.Text = "I Understand \r\n";
 			this.button26.UseVisualStyleBackColor = true;
 			this.button26.Click += new System.EventHandler(this.button26_Click);
 			// 
@@ -671,9 +672,9 @@
 			this.label68.AutoSize = true;
 			this.label68.Location = new System.Drawing.Point(84, 24);
 			this.label68.Name = "label68";
-			this.label68.Size = new System.Drawing.Size(160, 13);
+			this.label68.Size = new System.Drawing.Size(203, 26);
 			this.label68.TabIndex = 0;
-			this.label68.Text = "Trang này không còn khả dụng \r\n";
+			this.label68.Text = "ERROR the page could not be displayed \r\nTHE DEVELOPER DISABLED IT \r\n";
 			// 
 			// groupBox10
 			// 
@@ -2434,7 +2435,7 @@
 			this.label61.Name = "label61";
 			this.label61.Size = new System.Drawing.Size(72, 15);
 			this.label61.TabIndex = 20;
-			this.label61.Text = "27 11 2026 ";
+			this.label61.Text = "15 12 2026 ";
 			// 
 			// label60
 			// 
@@ -2483,9 +2484,9 @@
 			this.label53.Font = new System.Drawing.Font("Microsoft Sans Serif", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
 			this.label53.Location = new System.Drawing.Point(129, 124);
 			this.label53.Name = "label53";
-			this.label53.Size = new System.Drawing.Size(63, 15);
+			this.label53.Size = new System.Drawing.Size(72, 15);
 			this.label53.TabIndex = 14;
-			this.label53.Text = "02102026";
+			this.label53.Text = "30 11 2026 ";
 			// 
 			// label52
 			// 
@@ -2505,7 +2506,7 @@
 			this.label51.Name = "label51";
 			this.label51.Size = new System.Drawing.Size(69, 15);
 			this.label51.TabIndex = 12;
-			this.label51.Text = "09 11 2026";
+			this.label51.Text = "30 11 2026";
 			// 
 			// label50
 			// 
@@ -4578,6 +4579,7 @@
 			// 
 			// groupBox23
 			// 
+			this.groupBox23.Controls.Add(this.label139);
 			this.groupBox23.Controls.Add(this.linkLabel7);
 			this.groupBox23.Controls.Add(this.button16);
 			this.groupBox23.Controls.Add(this.label41);
@@ -4606,6 +4608,19 @@
 			this.groupBox23.TabIndex = 8;
 			this.groupBox23.TabStop = false;
 			this.groupBox23.Text = "Main Process ";
+			// 
+			// label139
+			// 
+			this.label139.AutoSize = true;
+			this.label139.BackColor = System.Drawing.Color.Red;
+			this.label139.Font = new System.Drawing.Font("Microsoft Sans Serif", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.label139.ForeColor = System.Drawing.SystemColors.ButtonFace;
+			this.label139.Location = new System.Drawing.Point(484, 60);
+			this.label139.Name = "label139";
+			this.label139.Size = new System.Drawing.Size(598, 18);
+			this.label139.TabIndex = 21;
+			this.label139.Text = "Trong quá trình soạn tập vui òng MỞ TẬP TỪNG MÔN xem ghi chú và ghi vào phần mềm " +
+    "\r\n";
 			// 
 			// linkLabel7
 			// 
@@ -5525,6 +5540,7 @@
 			// 
 			// userToolStripMenuItem
 			// 
+			this.userToolStripMenuItem.Font = new System.Drawing.Font("Segoe UI", 9F);
 			this.userToolStripMenuItem.Name = "userToolStripMenuItem";
 			this.userToolStripMenuItem.Size = new System.Drawing.Size(42, 23);
 			this.userToolStripMenuItem.Text = "User";
@@ -5563,6 +5579,7 @@
 			// 
 			// toolStripTextBox1
 			// 
+			this.toolStripTextBox1.Font = new System.Drawing.Font("Segoe UI", 9F);
 			this.toolStripTextBox1.Name = "toolStripTextBox1";
 			this.toolStripTextBox1.Size = new System.Drawing.Size(100, 23);
 			this.toolStripTextBox1.KeyDown += new System.Windows.Forms.KeyEventHandler(this.toolStripTextBox1_KeyDown);
@@ -6352,6 +6369,7 @@
 		private System.Windows.Forms.LinkLabel linkLabel7;
 		private System.Windows.Forms.Button button77;
 		private System.Windows.Forms.Button button78;
+		private System.Windows.Forms.Label label139;
 	}
 }
 

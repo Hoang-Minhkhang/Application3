@@ -204,7 +204,7 @@
 			this.tabPage2.Location = new System.Drawing.Point(4, 22);
 			this.tabPage2.Name = "tabPage2";
 			this.tabPage2.Padding = new System.Windows.Forms.Padding(3);
-			this.tabPage2.Size = new System.Drawing.Size(965, 495);
+			this.tabPage2.Size = new System.Drawing.Size(965, 500);
 			this.tabPage2.TabIndex = 1;
 			this.tabPage2.Text = "AboutUs";
 			this.tabPage2.UseVisualStyleBackColor = true;
@@ -255,7 +255,7 @@
 			this.tabPage3.Location = new System.Drawing.Point(4, 22);
 			this.tabPage3.Name = "tabPage3";
 			this.tabPage3.Padding = new System.Windows.Forms.Padding(3);
-			this.tabPage3.Size = new System.Drawing.Size(965, 495);
+			this.tabPage3.Size = new System.Drawing.Size(965, 500);
 			this.tabPage3.TabIndex = 2;
 			this.tabPage3.Text = "UpdateApplication";
 			this.tabPage3.UseVisualStyleBackColor = true;
@@ -275,9 +275,9 @@
 			this.label4.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
 			this.label4.Location = new System.Drawing.Point(27, 15);
 			this.label4.Name = "label4";
-			this.label4.Size = new System.Drawing.Size(364, 48);
+			this.label4.Size = new System.Drawing.Size(427, 24);
 			this.label4.TabIndex = 0;
-			this.label4.Text = "Hoàng  Minh Khang Application3.exe \r\nUPDATe\r\n";
+			this.label4.Text = "A brand new application is being developed ";
 			// 
 			// Form2
 			// 

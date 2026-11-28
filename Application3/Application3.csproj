@@ -16,7 +16,7 @@
     <IsWebBootstrapper>true</IsWebBootstrapper>
     <NuGetPackageImportStamp>
     </NuGetPackageImportStamp>
-    <PublishUrl>C:\Users\hoang\OneDrive\Máy tính\project\PRO3\Application3\app.publish\</PublishUrl>
+    <PublishUrl>C:\Users\MinhKhang\OneDrive\Máy tính\project\PRO3\Application3\app.publish\</PublishUrl>
     <Install>true</Install>
     <InstallFrom>Web</InstallFrom>
     <UpdateEnabled>true</UpdateEnabled>
@@ -33,7 +33,7 @@
     <SuiteName>Administrator</SuiteName>
     <CreateWebPageOnPublish>true</CreateWebPageOnPublish>
     <WebPage>publish.htm</WebPage>
-    <ApplicationRevision>4066</ApplicationRevision>
+    <ApplicationRevision>4067</ApplicationRevision>
     <ApplicationVersion>2.6.04.%2a</ApplicationVersion>
     <UseApplicationTrust>false</UseApplicationTrust>
     <CreateDesktopShortcut>true</CreateDesktopShortcut>
@@ -63,10 +63,10 @@
     <ApplicationIcon>HMK2.ico</ApplicationIcon>
   </PropertyGroup>
   <PropertyGroup>
-    <ManifestCertificateThumbprint>A935E903D17DAE5CE5134ABDA6B0B0F0980BD0A2</ManifestCertificateThumbprint>
+    <ManifestCertificateThumbprint>BF97555203079C82C53FF6192C8C9C389E6D6EC3</ManifestCertificateThumbprint>
   </PropertyGroup>
   <PropertyGroup>
-    <ManifestKeyFile>Application3_5_TemporaryKey.pfx</ManifestKeyFile>
+    <ManifestKeyFile>Application3_6_TemporaryKey.pfx</ManifestKeyFile>
   </PropertyGroup>
   <PropertyGroup>
     <GenerateManifests>true</GenerateManifests>
@@ -170,6 +170,7 @@
     <None Include="Application3_3_TemporaryKey.pfx" />
     <None Include="Application3_4_TemporaryKey.pfx" />
     <None Include="Application3_5_TemporaryKey.pfx" />
+    <None Include="Application3_6_TemporaryKey.pfx" />
     <None Include="Application3_TemporaryKey.pfx" />
     <None Include="packages.config" />
     <None Include="Properties\app.manifest" />
